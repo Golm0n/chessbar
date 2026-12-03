@@ -1,6 +1,6 @@
 # Échecs · barre d'évaluation
 
-Partie d'échecs à deux, en ligne, où l'on ne voit que la barre d'évaluation, sans meilleur coup ni chiffres.
+Partie d'échecs à deux, en ligne, avec la barre d'évaluation de Stockfish et son chiffre, sans meilleur coup. Les grosses gaffes arrêtent les pendules et sont rejouées en animation.
 
 
 ## Licence

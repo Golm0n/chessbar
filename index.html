@@ -29,8 +29,8 @@
       </div>
       <h2>Une erreur, et la barre te trahit.</h2>
       <p class="intro">
-        Joue une partie à deux et surveille la barre : si tu fais une erreur,
-        ton adversaire le voit tout de suite. Pas de meilleur coup, pas de chiffres, juste la barre.
+        Joue une partie à deux avec l'évaluation de Stockfish en direct : si tu fais une erreur,
+        ton adversaire le voit tout de suite. Et sur une vraie gaffe, tout s'arrête pour la rejouer en grand.
       </p>
     </section>
     <div class="card">
@@ -73,7 +73,7 @@
   <main id="game" hidden>
     <p id="status"></p>
     <div class="stage">
-      <div id="evalbar" aria-label="Barre d'évaluation"><div id="evalfill"></div></div>
+      <div id="evalbar" aria-label="Barre d'évaluation"><div id="evalfill"></div><span id="evalnum"></span></div>
       <div class="board-holder">
         <div id="board"></div>
         <div id="promo" hidden></div>
@@ -111,6 +111,23 @@
     règles : <a href="https://github.com/jhlywa/chess.js">chess.js</a> ·
     réseau : <a href="https://peerjs.com">PeerJS</a>
   </footer>
+
+  <!-- Animation de gaffe -->
+  <div id="blunder" hidden>
+    <button type="button" class="bl-mute"></button>
+    <div class="bl-inner">
+      <div class="bl-title"></div>
+      <div class="bl-scene">
+        <div class="bl-bar"><div class="bl-fill"></div></div>
+        <div class="bl-view"><div class="bl-board cg-wrap"></div><div class="bl-rec">● REPLAY</div></div>
+      </div>
+      <div class="bl-score"><span class="bl-from"></span> → <span class="bl-to"></span></div>
+      <div class="bl-who"></div>
+      <div class="bl-cap"></div>
+      <div class="muted small">Clique pour passer</div>
+    </div>
+    <div class="bl-ticker"><span></span></div>
+  </div>
 
   <script src="vendor/peerjs.min.js"></script>
   <script>
